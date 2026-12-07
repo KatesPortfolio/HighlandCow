@@ -37,32 +37,32 @@ const locations = [{
 const clans = [{
   "name": "MacThomas",
   "region": 1,
-  "crest": "../pic/MacThomas/MacThomas.png",
-  "tartan": "../pic/MacThomas/MacThomas_tartan.jpeg",
+  "crest": "pic/MacThomas/MacThomas.png",
+  "tartan": "pic/MacThomas/MacThomas_tartan.jpeg",
   "color": "#3C4360"
 }, {
   "name": "MacDowall",
   "region": 2,
-  "crest": "../pic/MacDowall/MacDowall.png",
-  "tartan": "../pic/MacDowall/MacDowall_Tartan.jpeg",
+  "crest": "pic/MacDowall/MacDowall.png",
+  "tartan": "pic/MacDowall/MacDowall_Tartan.jpeg",
   "color": "#6C82BC"
 }, {
   "name": "MacQueen",
   "region": 3,
-  "crest": "../pic/MacQueen/Macqueen.png",
-  "tartan": "../pic/MacQueen/Macqueen_tartan.png",
+  "crest": "pic/MacQueen/Macqueen.png",
+  "tartan": "pic/MacQueen/Macqueen_tartan.png",
   "color": "#C80000"
 }, {
   "name": "MacLeod",
   "region": 4,
-  "crest": "../pic/Macleod/Macleod.png",
-  "tartan": "../pic/Macleod/Macleod_tartans.png",
+  "crest": "pic/Macleod/Macleod.png",
+  "tartan": "pic/Macleod/Macleod_tartans.png",
   "color": "#C8C800"
 }, {
   "name": "MacKinnon",
   "region": 5,
-  "crest": "../pic/MacKinnon/MacKinnon.png",
-  "tartan": "../pic/MacKinnon/MacKinnon_tartan.jpeg",
+  "crest": "pic/MacKinnon/MacKinnon.png",
+  "tartan": "pic/MacKinnon/MacKinnon_tartan.jpeg",
   "color": "#5D5B2C"
 }]
 
@@ -133,28 +133,28 @@ const participants = [{
   "clan": "MacThomas",
   "age": 9,
   "furcolor": "Black",
-  "img": "../pic/MacThomas/Ewan_MacLeish.png"
+  "img": "pic/MacThomas/Ewan_MacLeish.png"
 }, {
   "id": 173,
   "name": "Callum Fraser",
   "clan": "MacThomas",
   "age": 7,
   "furcolor": "Red",
-  "img": "../pic/MacThomas/Callum_Fraser.png"
+  "img": "pic/MacThomas/Callum_Fraser.png"
 }, {
   "id": 269,
   "name": "Fergus MacAlister",
   "clan": "MacThomas",
   "age": 5,
   "furcolor": "Dark brown",
-  "img": "../pic/MacThomas/Fergus_MacAlister.png"
+  "img": "pic/MacThomas/Fergus_MacAlister.png"
 }, {
   "id": 58,
   "name": "Dougal MacRae",
   "clan": "MacThomas",
   "age": 5,
   "furcolor": "Red",
-  "img": "../pic/MacThomas/Dougal_MacRae.png"
+  "img": "pic/MacThomas/Dougal_MacRae.png"
 },
 
 {
@@ -163,28 +163,28 @@ const participants = [{
   "clan": "MacDowall",
   "age": 6,
   "furcolor": "Dark brown",
-  "img": "../pic/MacDowall/Alistair_Buchanan.png"
+  "img": "pic/MacDowall/Alistair_Buchanan.png"
 }, {
   "id": 206,
   "name": "Hamish Sinclair",
   "clan": "MacDowall",
   "age": 6,
   "furcolor": "Yellow",
-  "img": "../pic/MacDowall/Hamish_Sinclair.png"
+  "img": "pic/MacDowall/Hamish_Sinclair.png"
 }, {
   "id": 190,
   "name": "Iain MacDougall",
   "clan": "MacDowall",
   "age": 7,
   "furcolor": "Dark brown",
-  "img": "../pic/MacDowall/Iain_MacDougall.png"
+  "img": "pic/MacDowall/Iain_MacDougall.png"
 }, {
   "id": 68,
   "name": "Lachlan MacPherson",
   "clan": "MacDowall",
   "age": 5,
   "furcolor": "Red",
-  "img": "../pic/MacDowall/Lachlan_MacPherson.png"
+  "img": "pic/MacDowall/Lachlan_MacPherson.png"
 },
 
 {
@@ -193,28 +193,28 @@ const participants = [{
   "clan": "MacQueen",
   "age": 4,
   "furcolor": "Yellow",
-  "img": "../pic/MacQueen/Torin_MacNab.png"
+  "img": "pic/MacQueen/Torin_MacNab.png"
 }, {
   "id": 201,
   "name": "Brodie Cameron",
   "clan": "MacQueen",
   "age": 8,
   "furcolor": "White",
-  "img": "../pic/MacQueen/Brodie_Cameron.png"
+  "img": "pic/MacQueen/Brodie_Cameron.png"
 }, {
   "id": 149,
   "name": "Angus MacFarlane",
   "clan": "MacQueen",
   "age": 3,
   "furcolor": "Black",
-  "img": "../pic/MacQueen/Angus_MacFarlane.png"
+  "img": "pic/MacQueen/Angus_MacFarlane.png"
 }, {
   "id": 235,
   "name": "Struan MacGillivray",
   "clan": "MacQueen",
   "age": 5,
   "furcolor": "Red",
-  "img": "../pic/MacQueen/Struan_MacGillivray.png"
+  "img": "pic/MacQueen/Struan_MacGillivray.png"
 },
 
 {
@@ -223,28 +223,28 @@ const participants = [{
   "clan": "MacLeod",
   "age": 3,
   "furcolor": "Yellow",
-  "img": "../pic/MacLeod/Finlay_MacEwan.png"
+  "img": "pic/MacLeod/Finlay_MacEwan.png"
 }, {
   "id": 290,
   "name": "Rory MacCallum",
   "clan": "MacLeod",
   "age": 2,
   "furcolor": "White",
-  "img": "../pic/MacLeod/Rory_MacCallum.png"
+  "img": "pic/MacLeod/Rory_MacCallum.png"
 }, {
   "id": 12,
   "name": "Tavish MacInnes",
   "clan": "MacLeod",
   "age": 3,
   "furcolor": "Dark brown",
-  "img": "../pic/MacLeod/Tavish_MacInnes.png"
+  "img": "pic/MacLeod/Tavish_MacInnes.png"
 }, {
   "id": 182,
   "name": "Duncan MacBride",
   "clan": "MacLeod",
   "age": 2,
   "furcolor": "Red",
-  "img": "../pic/MacLeod/Duncan_MacBride.png"
+  "img": "pic/MacLeod/Duncan_MacBride.png"
 },
 
 {
@@ -253,28 +253,28 @@ const participants = [{
   "clan": "MacKinnon",
   "age": 4,
   "furcolor": "White",
-  "img": "../pic/MacKinnon/Blair_MacGregor.png"
+  "img": "pic/MacKinnon/Blair_MacGregor.png"
 }, {
   "id": 140,
   "name": "Niall MacKellar",
   "clan": "MacKinnon",
   "age": 9,
   "furcolor": "Red",
-  "img": "../pic/MacKinnon/Niall_MacKellar.png"
+  "img": "pic/MacKinnon/Niall_MacKellar.png"
 }, {
   "id": 274,
   "name": "Gregor MacQuarrie",
   "clan": "MacKinnon",
   "age": 8,
   "furcolor": "Black",
-  "img": "../pic/MacKinnon/Gregor_MacQuarrie.png"
+  "img": "pic/MacKinnon/Gregor_MacQuarrie.png"
 }, {
   "id": 156,
   "name": "Keir MacLennan",
   "clan": "MacKinnon",
   "age": 7,
   "furcolor": "Dark Brown",
-  "img": "../pic/MacKinnon/Keir_MacLennan.png"
+  "img": "pic/MacKinnon/Keir_MacLennan.png"
 },
 
 
@@ -284,28 +284,28 @@ const participants = [{
   "clan": "MacThomas",
   "age": 9,
   "furcolor": "Black",
-  "img": "../pic/MacThomas/Ewan_MacLeish.png",
+  "img": "pic/MacThomas/Ewan_MacLeish.png",
 }, {
   "id": 180,
   "name": "Alasdair Campbell",
   "clan": "MacThomas",
   "age": 7,
   "furcolor": "Red",
-  "img": "../pic/MacThomas/Callum_Fraser.png"
+  "img": "pic/MacThomas/Callum_Fraser.png"
 }, {
   "id": 148,
   "name": "Fraser MacKenzie",
   "clan": "MacThomas",
   "age": 5,
   "furcolor": "Dark brown",
-  "img": "../pic/MacThomas/Fergus_MacAlister.png"
+  "img": "pic/MacThomas/Fergus_MacAlister.png"
 }, {
   "id": 76,
   "name": "Gordon MacLeod",
   "clan": "MacThomas",
   "age": 5,
   "furcolor": "Red",
-  "img": "../pic/MacThomas/Dougal_MacRae.png"
+  "img": "pic/MacThomas/Dougal_MacRae.png"
 },
 
 {
@@ -314,28 +314,28 @@ const participants = [{
   "clan": "MacDowall",
   "age": 6,
   "furcolor": "Dark brown",
-  "img": "../pic/MacDowall/Malcolm_Stewart.png"
+  "img": "pic/MacDowall/Malcolm_Stewart.png"
 }, {
   "id": 169,
   "name": "Bruce MacDonald",
   "clan": "MacDowall",
   "age": 6,
   "furcolor": "Yellow",
-  "img": "../pic/MacDowall/Hamish_Sinclair.png"
+  "img": "pic/MacDowall/Hamish_Sinclair.png"
 }, {
   "id": 195,
   "name": "Neil MacIntyre",
   "clan": "MacDowall",
   "age": 7,
   "furcolor": "Dark brown",
-  "img": "../pic/MacDowall/Iain_MacDougall.png"
+  "img": "pic/MacDowall/Iain_MacDougall.png"
 }, {
   "id": 181,
   "name": "Ross MacArthur",
   "clan": "MacDowall",
   "age": 5,
   "furcolor": "Red",
-  "img": "../pic/MacDowall/Lachlan_MacPherson.png"
+  "img": "pic/MacDowall/Lachlan_MacPherson.png"
 },
 
 {
@@ -344,28 +344,28 @@ const participants = [{
   "clan": "MacQueen",
   "age": 4,
   "furcolor": "Yellow",
-  "img": "../pic/MacQueen/Torin_MacNab.png"
+  "img": "pic/MacQueen/Torin_MacNab.png"
 }, {
   "id": 141,
   "name": "Cameron MacKey",
   "clan": "MacQueen",
   "age": 8,
   "furcolor": "White",
-  "img": "../pic/MacQueen/Brodie_Cameron.png"
+  "img": "pic/MacQueen/Brodie_Cameron.png"
 }, {
   "id": 81,
   "name": "Aidan MacFerguson",
   "clan": "MacQueen",
   "age": 3,
   "furcolor": "Black",
-  "img": "../pic/MacQueen/Angus_MacFarlane.png"
+  "img": "pic/MacQueen/Angus_MacFarlane.png"
 }, {
   "id": 124,
   "name": "Lewis MacNiven",
   "clan": "MacQueen",
   "age": 5,
   "furcolor": "Red",
-  "img": "../pic/MacQueen/Struan_MacGillivray.png"
+  "img": "pic/MacQueen/Struan_MacGillivray.png"
 },
 
 {
@@ -374,28 +374,28 @@ const participants = [{
   "clan": "MacLeod",
   "age": 3,
   "furcolor": "Yellow",
-  "img": "../pic/MacLeod/Finlay_MacEwan.png"
+  "img": "pic/MacLeod/Finlay_MacEwan.png"
 }, {
   "id": 150,
   "name": "Scott MacLaren",
   "clan": "MacLeod",
   "age": 2,
   "furcolor": "White",
-  "img": "../pic/MacLeod/Rory_MacCallum.png"
+  "img": "pic/MacLeod/Rory_MacCallum.png"
 }, {
   "id": 214,
   "name": "Douglas MacAulay",
   "clan": "MacLeod",
   "age": 3,
   "furcolor": "Dark brown",
-  "img": "../pic/MacLeod/Tavish_MacInnes.png"
+  "img": "pic/MacLeod/Tavish_MacInnes.png"
 }, {
   "id": 268,
   "name": "Steve MacLeed",
   "clan": "MacLeod",
   "age": 2,
   "furcolor": "Red",
-  "img": "../pic/MacLeod/Duncan_MacBride.png"
+  "img": "pic/MacLeod/Duncan_MacBride.png"
 },
 
 
@@ -405,7 +405,7 @@ const participants = [{
   "clan": "MacKinnon",
   "age": 4,
   "furcolor": "White",
-  "img": "../pic/MacKinnon/Blair_MacGregor.png"
+  "img": "pic/MacKinnon/Blair_MacGregor.png"
 },
 
 {
@@ -414,28 +414,28 @@ const participants = [{
   "clan": "MacKinnon",
   "age": 9,
   "furcolor": "Red",
-  "img": "../pic/MacKinnon/Murray_MacBain.png"
+  "img": "pic/MacKinnon/Murray_MacBain.png"
 }, {
   "id": 179,
   "name": "Steve MacFluff",
   "clan": "MacKinnon",
   "age": 8,
   "furcolor": "Black",
-  "img": "../pic/MacKinnon/Gregor_MacQuarrie.png"
+  "img": "pic/MacKinnon/Gregor_MacQuarrie.png"
 }, {
   "id": 122,
   "name": "Robert Stewart",
   "clan": "MacKinnon",
   "age": 7,
   "furcolor": "Dark Brown",
-  "img": "../pic/MacKinnon/Keir_MacLennan.png"
+  "img": "pic/MacKinnon/Keir_MacLennan.png"
 }, {
   "id": 296,
   "name": "Melvin MacKenzie",
   "clan": "MacThomas",
   "age": 5,
   "furcolor": "Dark brown",
-  "img": "../pic/MacThomas/Fergus_MacAlister.png"
+  "img": "pic/MacThomas/Fergus_MacAlister.png"
 },
 {
   "id": 82,
@@ -443,28 +443,28 @@ const participants = [{
   "clan": "MacDowall",
   "age": 6,
   "furcolor": "Dark brown",
-  "img": "../pic/MacDowall/Alistair_Buchanan.png"
+  "img": "pic/MacDowall/Alistair_Buchanan.png"
 }, {
   "id": 11,
   "name": "Christopher Stirling",
   "clan": "MacQueen",
   "age": 8,
   "furcolor": "White",
-  "img": "../pic/MacQueen/Brodie_Cameron.png"
+  "img": "pic/MacQueen/Brodie_Cameron.png"
 }, {
   "id": 19,
   "name": "Kenneth MacDougal",
   "clan": "MacLeod",
   "age": 2,
   "furcolor": "Red",
-  "img": "../pic/MacLeod/Duncan_MacBride.png"
+  "img": "pic/MacLeod/Duncan_MacBride.png"
 }, {
   "id": 119,
   "name": "David Tennant",
   "clan": "MacKinnon",
   "age": 8,
   "furcolor": "Black",
-  "img": "../pic/MacKinnon/Gregor_MacQuarrie.png"
+  "img": "pic/MacKinnon/Gregor_MacQuarrie.png"
 }]
 
 

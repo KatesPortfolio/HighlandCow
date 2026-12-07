@@ -66,7 +66,7 @@ function drawClanMap() {
 
   svg
     .append("image")
-    .attr("href", "../pic/Scotland.jpg")
+    .attr("href", "pic/Scotland.jpg")
     .attr("width", width)
     .attr("height", height);
 
