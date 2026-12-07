@@ -1,0 +1,63 @@
+h1,
+h2 {
+    font-family: irish grover;
+    text-align: center;
+}
+
+.h2_style {
+    color:#233629;
+}
+
+#info_box {
+    width: 550px;
+    margin: auto auto;
+    font-family: "Instrumental serif"; font-size: 16px;
+}
+#seasonButtons {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px; 
+}
+
+#svgElement {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    justify-items: center;
+}
+
+#stackedChart {
+    grid-column: 1 / -1;
+}
+
+#colorBoxes div {
+    height: 20px; width: 20px;
+}
+
+#mooOff_color {
+    background-color: #FF0FBB;
+
+}
+
+#mountainRace_color {
+    background-color: #1CB5B5;
+
+}
+
+#fluffStyling_color {
+    background-color: #48C973;
+
+}
+
+#whiskeyBarrel_color {
+    background-color: #FF9000;
+
+}
+
+#bagPipe_color {
+    background-color: #A600FF;
+
+}

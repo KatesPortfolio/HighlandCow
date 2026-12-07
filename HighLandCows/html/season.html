@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seasons</title>
+    <link rel="stylesheet" href="../CSS/style.css">
+    <link rel="stylesheet" href="../CSS/season.css">
+    <link rel="stylesheet" href="../CSS/nav.css">
+</head>
+<body>
+    <div id="header"></div>
+    <main>
+        <div id="content">
+            <h1 class="h2_style">Scores per season</h1>
+            <div id="info_box">
+                <p>This page displays competition statistics for different clans across multiple seasons. Filter the data by season using buttons, which updates two types of charts — a stacked bar chart showing each clan's total points broken down by discipline, and individual bar charts for each of the five disciplines. The charts visualizes how clans have performed relative to each other in events such as Moo-Off, Fluff-styling, Mountain Race, Whiskey-kicking, and Bagpipe!</p>
+            </div>
+            <div id="filteringBoxes">
+                <div id="seasonButtons">
+                    <button id="currentSeason" class="filteringBoxesDIV buttonActive" data-season="0">Current
+                        Season</button>
+                    <button id="season1" class="filteringBoxesDIV" data-season="1">Season 1</button>
+                    <button id="season2" class="filteringBoxesDIV" data-season="2">Season 2</button>
+                    <button id="season3" class="filteringBoxesDIV" data-season="3">Season 3</button>
+                    <button id="season4" class="filteringBoxesDIV" data-season="4">Season 4</button>
+                    <button id="season5" class="filteringBoxesDIV" data-season="5">Season 5</button>
+                    <button id="season6" class="filteringBoxesDIV" data-season="6">Season 6</button>
+                    <button id="season7" class="filteringBoxesDIV" data-season="7">Season 7</button>
+                    <button id="season8" class="filteringBoxesDIV" data-season="8">Season 8</button>
+                </div>
+            </div>
+            <div id="svgElement">
+                <svg id="stackedChart"></svg>
+                <div id="firstCompetition" class="competitionDiv">
+                    <h2 class="h2_style">The great Moo-of</h2>
+                    <svg id="moo-off"></svg>
+                </div>
+                <div id="secondCompetition" class="competitionDiv">
+                    <h2 class="h2_style">Fluff-styling</h2>
+                    <svg id="fluff"></svg>
+                </div>
+                <div id="thirdCompetition" class="competitionDiv">
+                    <h2 class="h2_style">Mountain-Race</h2>
+                    <svg id="mountainRace"></svg>
+                </div>
+                <div id="fourthCompetition" class="competitionDiv">
+                    <h2 class="h2_style">Whiskey-Kicking</h2>
+                    <svg id="whiskey"></svg>
+                </div>
+                <div id="fifthCompetition" class="competitionDiv">
+                    <h2 class="h2_style">The bagpipe test</h2>
+                    <svg id="bagpipe"></svg>
+                </div>
+            </div>
+        </div>
+    </main>
+    <script src="../d3.v7.min.js"></script>
+    <script src="../dataset.js"></script>
+    <script src="../javascript/functions.js"></script>
+    <script src="../javascript/header.js"></script>
+    <script src="../javascript/season.js"></script>
+</body>
+</html>
